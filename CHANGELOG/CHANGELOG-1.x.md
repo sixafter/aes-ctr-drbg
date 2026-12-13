@@ -16,6 +16,7 @@ Date format: `YYYY-MM-DD`
 ### Removed
 ### Fixed
 ### Security
+- **risk:** Upgraded [cosign](https://github.com/sigstore/cosign-installer) to version `4.1.4`.
 
 ---
 
