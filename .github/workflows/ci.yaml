@@ -1,4 +1,4 @@
-# Copyright (c) 2024-2026 Six After, Inc
+# Copyright (c) 2024 Six After, Inc
 #
 # This source code is licensed under the Apache 2.0 License found in the
 # LICENSE file in the root directory of this source tree.
@@ -64,7 +64,7 @@ jobs:
 
       # See: https://github.com/golangci/golangci-lint-action
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           args: --timeout=30m --config=.golangci.yaml
 
@@ -86,7 +86,7 @@ jobs:
 
       # See: https://github.com/SonarSource/sonarqube-scan-action
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
           GITHUB_USER: ${{ github.actor }}
