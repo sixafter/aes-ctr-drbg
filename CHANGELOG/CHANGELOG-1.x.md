@@ -19,6 +19,21 @@ Date format: `YYYY-MM-DD`
 
 ---
 
+## [1.25.0] - 2026-12-31
+
+### Added
+### Changed
+- **debt:** Upgraded CI dependencies to their latest stable versions.
+- **debt:** Added the four remaining fuzz tests to the make fuzz target.
+- **debt:** Moved the performance benchmarks from the README to BENCHMARKS.md and updated the results.
+
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+---
+
 ## [1.24.0] - 2026-12-24
 
 ### Added
@@ -471,7 +486,8 @@ Date format: `YYYY-MM-DD`
 ### Fixed
 ### Security
 
-[Unreleased]: https://github.com/sixafter/aes-ctr-drbg/compare/v1.24.0...HEAD
+[Unreleased]: https://github.com/sixafter/aes-ctr-drbg/compare/v1.25.0...HEAD
+[1.25.0]: https://github.com/sixafter/aes-ctr-drbg/compare/v1.24.0...v1.25.0
 [1.24.0]: https://github.com/sixafter/aes-ctr-drbg/compare/v1.23.0...v1.24.0
 [1.23.0]: https://github.com/sixafter/aes-ctr-drbg/compare/v1.22.0...v1.23.0
 [1.22.0]: https://github.com/sixafter/aes-ctr-drbg/compare/v1.21.0...v1.22.0
